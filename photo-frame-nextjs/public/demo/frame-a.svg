@@ -1,0 +1,9 @@
+<svg width="2160" height="2880" viewBox="0 0 2160 2880" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="2160" height="2880" fill="transparent"/>
+  <rect x="48" y="48" width="2064" height="2784" rx="90" stroke="#1E3A8A" stroke-width="52"/>
+  <rect x="108" y="108" width="1944" height="2664" rx="70" stroke="#93C5FD" stroke-width="14" stroke-dasharray="18 18"/>
+  <circle cx="270" cy="270" r="90" fill="#1D4ED8" fill-opacity="0.16"/>
+  <circle cx="1890" cy="2610" r="110" fill="#60A5FA" fill-opacity="0.14"/>
+  <rect x="258" y="2410" width="1644" height="230" rx="42" fill="#0F172A" fill-opacity="0.72"/>
+  <text x="1080" y="2550" fill="#ffffff" font-size="96" text-anchor="middle" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">活動紀念邊框 A</text>
+</svg>

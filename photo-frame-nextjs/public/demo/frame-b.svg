@@ -1,0 +1,9 @@
+<svg width="2160" height="2880" viewBox="0 0 2160 2880" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="2160" height="2880" fill="transparent"/>
+  <rect x="60" y="60" width="2040" height="2760" rx="110" stroke="#0F766E" stroke-width="38"/>
+  <path d="M140 320C430 160 720 120 1080 120C1440 120 1730 160 2020 320" stroke="#5EEAD4" stroke-width="18"/>
+  <path d="M140 2560C430 2720 720 2760 1080 2760C1440 2760 1730 2720 2020 2560" stroke="#5EEAD4" stroke-width="18"/>
+  <rect x="180" y="180" width="1800" height="2520" rx="88" stroke="#99F6E4" stroke-width="10" stroke-dasharray="10 18"/>
+  <rect x="320" y="210" width="1520" height="180" rx="36" fill="#0F766E" fill-opacity="0.85"/>
+  <text x="1080" y="330" fill="#ffffff" font-size="96" text-anchor="middle" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">活動紀念邊框 B</text>
+</svg>
