@@ -1,16 +1,21 @@
 export function buildSafeName(value: string): string {
-  return String(value || 'file')
+  const normalized = String(value || 'file')
     .trim()
     .toLowerCase()
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
     .replace(/\.[^.]+$/, '')
-    .replace(/[^a-z0-9\u4e00-\u9fff-_]+/gi, '-')
+    .replace(/[^a-z0-9-_]+/g, '-')
     .replace(/-+/g, '-')
-    .replace(/^-|-$/g, '') || 'file';
+    .replace(/^-|-$/g, '');
+
+  return normalized || 'file';
 }
 
 export function getFileExtension(fileName: string, fallback = 'png'): string {
   const match = fileName.match(/\.([^.]+)$/);
-  return match?.[1]?.toLowerCase() || fallback;
+  const extension = match?.[1]?.toLowerCase() || fallback;
+  return extension.replace(/[^a-z0-9]+/g, '') || fallback;
 }
 
 export function formatDateTime(value: string): string {
